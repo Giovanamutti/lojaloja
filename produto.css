@@ -1,0 +1,111 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Courier New', Courier, monospace; 
+}
+
+body {
+    background-color: rgb(10, 10, 10);
+    color: #169600;
+}
+
+.cabeca {
+    background-color: black;
+    padding: 20px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 2px solid #169600;
+}
+
+.giovanaminhamusa {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 50px;
+    padding: 60px 5%;
+    flex-wrap: wrap;
+}
+
+.molduraimg {
+    max-width: 450px;
+    border: 1px solid #169600;
+    padding: 10px;
+    background: #000;
+}
+
+.molduraimg img {
+    width: 100%;
+    display: block;
+    filter: brightness(0.8) contrast(1.2); 
+}
+
+.vitor {
+    max-width: 450px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    border-left: 3px double #169600;
+    padding-left: 25px;
+}
+
+.vitor h1 {
+    font-size: 2.5rem;
+    letter-spacing: -1px;
+}
+
+.preco {
+    font-size: 2rem;
+    color: #00ff88;
+    font-weight: bold;
+}
+
+.descricao {
+    line-height: 1.6;
+    color: #00ff88;
+}
+
+/* Classe butao personalizada */
+.butao {
+    background: transparent;
+    border: 1px solid #169600;
+    color: #169600;
+    padding: 15px 25px;
+    cursor: pointer;
+    font-weight: bold;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.butao:hover {
+    background: #169600;
+    color: black;
+}
+
+.botoes {
+    display: flex;
+    gap: 10px;
+}
+
+.detalhes {
+    padding: 40px 10%;
+    background: #0a0a0a;
+    border-top: 1px dashed #169600;
+}
+
+.detalhes h2 {
+    margin-bottom: 20px;
+    font-size: 1.2rem;
+}
+
+.pe {
+    text-align: center;
+    padding: 30px;
+    color: #054100;
+}
+
+@media (max-width: 768px) {
+    .giovanaminhamusa { flex-direction: column; align-items: center; }
+    .vitor { border-left: none; border-top: 3px double #169600; padding: 20px 0; }
+}
